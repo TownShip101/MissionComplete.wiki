@@ -1,0 +1,95 @@
+
+## Summary 
+Mission Command is a Goal\Mission\Quest\Collabration Framework is a mod for other modders or players to create or interact with quests within FortressCraft Evolved.
+
+Note: If you are looking for Missions\Quests try the "Mission Complete" modpack, with 
+* Episode 1 - Stranded (Storyline Quest Series)
+* Episode 2 - Under an Alien Sky (Storyline Quest Series)
+* Episode 3 - We're Not Alone (Storyline Quest Series)
+* Standalone - Journey to the Center - A Mission Command Quest Line For Automation
+* Standalone - Challenge Collection #1 - A group challenges for any player to explore
+
+Note: This mod does not add any quests by itself, it only adds the framework for other mods to add quests 
+Note: Requires mod "Mission Tablet"
+
+## What does this aim to solve?
+
+## Feature Summary
+Standardized System for:
+* Missions\Quests\Goals
+* Individual\Shared Tasks
+* Dialog\Storyline
+Standardized Toolset for creating and handling Missions\Quests\Goals
+
+## What is added to the game?
+
+### Mission Command App (Player)- (ModExtension: Mission Tablet Application)
+
+Start Here: The primary interface for interacting with a player. Can be equipped with player suit slots.
+
+-Modules-
+-- Quest Log (Available, Active, Completed)
+-- Task Log (Personal, Shared)
+
+Required Research: TODO - Pending
+
+## New Machines
+### Mission Communication Arrary - Small
+
+Single block machine that allows players to link their tablets together to complete quests together and view shared tasks.
+
+-Each Player\Team Member must right-click the "Communication Array - Small" with a Mission Tablet to create the link/subscription
+
+### Mission Communication Array - Large - Multiblock - (Brainstorm\Future Idea)
+
+Gating mechanic for missions\quests\triggers. Allows players to upgrade their Mission Tablet to accept new content.
+
+-Must be linked to a Tablet.
+
+### Mission Pod
+A container that can be used for location/container based mission/quests.
+
+
+## Dimensial Transiver - (Machine)
+
+Allows a player to turn in the items required or pick up a reward, when applicable. Must be linked with a Tablet.
+
+Required Research: TODO Pending (e.g. Mission Access - IO)
+
+## Future Ideas
+### Mission Teleport (Machine)
+Transports the player to a quest location.
+### Mission Command Admin Application - (ModExtension: Mission Tablet Application) - Future Idea
+An interface for creating or managing quests. TODO - Persistence may not be possible and need to be exported to be handled outside of the game.
+
+## Quest\Mission\Goal(Concept)
+
+### Mission Types
+Player
+- Single Instance
+- 
+
+Group
+
+### Dialog UI
+
+
+## Admin Commands
+
+### TODO - Modify Quest States
+
+## Mod Configuration
+
+* rewards_enabled: true
+
+
+
+
+
+
+
+    <Id>StormDragon.MissionCommand</Id>
+    <Name>Mission Command - A Quest Mission Goal Collabration Framework</Name>
+    <Version>0.0.1</Version>
+    <IsLocalMod>false</IsLocalMod>
+    <IsServerOnlyMod>false</IsServerOnlyMod>
