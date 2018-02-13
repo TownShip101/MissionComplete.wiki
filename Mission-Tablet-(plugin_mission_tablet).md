@@ -28,6 +28,8 @@ Required Research: Default
 ### Mailbox App (Admin)- (Mission Tablet Application) (Future Idea)
 Allows for a player to debug all messages across all tablets. This can useful when trying to debug issues on a multiplayer server.
 
+TODO - Ensure that the player is notified when needed for events such as completed quest, progress updated, etc.
+
 Required Research: None - Config Option
 
 ### System\Settings App (Player)- (Mission Tablet Application) (Future Idea)
