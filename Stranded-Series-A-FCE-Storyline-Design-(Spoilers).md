@@ -21,8 +21,10 @@ Persistence
 Episode 1 Gated Goal: Construct your first Small Communication Array
 Scope: Covers basically T1/T2
 
-[GATE 1] Immediate Situation - Reflection
-[GATE 1] Technology Introduction - Phase 1
+### Missions
+
+* GATE 1 - Immediate Situation - Reflection
+* GATE 1 - Technology Introduction - Phase 1
 
 | ID | Mission | Details |
 | --- | --- | --- |
@@ -34,8 +36,10 @@ Scope: Covers basically T1/T2
 |  | CPH |  |
 |  | Ship |  |
 
-[GATE 2] Immediate Situation - Taking Stock
-[GATE 2] Personal Backstory (Dynamic/Multiple Options)
+***
+
+* GATE 2 - Immediate Situation - Taking Stock
+* GATE 2 - Personal Backstory (Dynamic/Multiple Options)
 
 | ID | Mission | Details |
 | --- | --- | --- |
@@ -46,8 +50,10 @@ Scope: Covers basically T1/T2
 |  | Backstory | Why were you in space at this time and location (Class Selection) |
 |  | Backstory | What/If anything you left behind |
 
-[GATE 3] Technology Introduction - Phase 2
-[GATE 3] Immediate Situation - A Plan
+***
+
+* GATE 3 - Technology Introduction - Phase 2
+* GATE 3 - Immediate Situation - A Plan
 
 | ID | Mission | Details |
 | --- | --- | --- |
@@ -57,6 +63,8 @@ Scope: Covers basically T1/T2
 |  | Flora\Fauna |  |
 |  | Backstory | Why were you in space at this time and location (Class Selection) |
 |  | Backstory | What/If anything you left behind |
+
+***
 
 
 
