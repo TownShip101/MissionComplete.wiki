@@ -53,4 +53,8 @@ Actions: TODO
 Simple Dialog Choice Trigger
 Actions: TODO 
 
-__DESCRIPTIONSTOP__
+# Design
+## UI
+
+
+
