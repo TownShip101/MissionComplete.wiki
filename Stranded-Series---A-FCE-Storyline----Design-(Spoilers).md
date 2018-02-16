@@ -21,37 +21,44 @@ Persistence
 Episode 1 Gated Goal: Construct your first Small Communication Array
 Scope: Covers basically T1/T2
 
-| GATE | ID | Group | Mission | Details |
-| --- | --- | --- | --- | --- |
-| 1 |  | Immediate Situation - Reflection |   |   |
-|  |   |   |   Orbital Station  |   |
-|  |   |   |   Impact and Crash  |   |
-|  |   |   |   Planet |   |
-|  |   |   |   |   |   |
-| 1 |   | Technology Introduction - Phase 1  |   |   |   |
-|  |   |   |   CPH |   |
-|  |   |   |   Ship |   |
-|  |   |   |   Tablet (Mission System) |   |
-|  |   |   |   |  |   |
-| 2 |   | Immediate Situation - Taking Stock |   |  |   |
-|  |   |   |  Crashsite\Repair?  |   |
-|  |   |   |  Soil  |   |
-|  |   |   |  Flora\Fauna  |   |
-|  |   |   |  unable to contact anyone in orbit  |   |
-| 2 |   |  Personal Backstory (Dynamic/Multiple Options) |    |   |
-|  |   |   |  Why were you in space at this time and location (Class Selection)  |   |
-|  |   |   |  What/If anything you left behind  |   |
-| 3 |   |  Technology Introduction - Phase 2 |    |   |
-|  |   |   |  Comm Array (Mission System)  |   |
-|  |   |   |   Fabricators |   |
-|  |   |   |  Too much for humans alone, Automation  |   |
-|  |   | Immediate Situation - A Plan  |    |   |
-|  |   |   |    |   |
-|  |   |   |    |   |
-|  |   |   |    |   |
-|  |   |   |    |   |
-|  |   |   |    |   |
-|  |   |   |    |   |
+[GATE 1] Immediate Situation - Reflection
+[GATE 1] Technology Introduction - Phase 1
+
+| ID | Mission | Details |
+| --- | --- | --- |
+|  | Gate 1 to 2 |  |
+|  | Tablet  | (Mission System) |
+|  | Orbital Station |  |
+|  | Impact and Crash |  |
+|  | Planet  |  |
+|  | CPH |  |
+|  | Ship |  |
+
+[GATE 2] Immediate Situation - Taking Stock
+[GATE 2] Personal Backstory (Dynamic/Multiple Options)
+
+| ID | Mission | Details |
+| --- | --- | --- |
+|  | Gate 2 to 3 | unable to contact anyone in orbit |
+|  | Crashsite | Repair? |
+|  | Soil   |  |
+|  | Flora\Fauna |  |
+|  | Backstory | Why were you in space at this time and location (Class Selection) |
+|  | Backstory | What/If anything you left behind |
+
+[GATE 3] Technology Introduction - Phase 2
+[GATE 3] Immediate Situation - A Plan
+
+| ID | Mission | Details |
+| --- | --- | --- |
+|  | Gate 3 to ? | Comm Array (Mission System) |
+|  | Fabricators  |  |
+|  | Automation  | Too much for humans alone |
+|  | Flora\Fauna |  |
+|  | Backstory | Why were you in space at this time and location (Class Selection) |
+|  | Backstory | What/If anything you left behind |
+
+
 
 ## Episode 2 - Under an Alien Sky
 Episode 2 Gated Goal: 
