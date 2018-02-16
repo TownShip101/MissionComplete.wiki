@@ -3,10 +3,11 @@
 Mission Command is a Goal\Mission\Quest\Collabration Framework is a mod for other modders or players to create or interact with quests within FortressCraft Evolved.
 
 Note: If you are looking for Missions\Quests try the "Mission Complete" mod quest pack, which contains:
+
 **Stranded Series - A FCE Storyline**
-* Episode 1 - Stranded (Storyline Quest Series)
-* Episode 2 - Under an Alien Sky (Storyline Quest Series)
-* Episode 3 - We're Not Alone (Storyline Quest Series)
+* Episode 1 - Stranded 
+* Episode 2 - Under an Alien Sky
+* Episode 3 - We're Not Alone
 
 **Gameplay Series**
 * Standalone - Journey to the Center - A Mission Command Quest Line For Automation
@@ -61,13 +62,13 @@ An interface for creating or managing quests. TODO - Persistence may not be poss
 ### Mission Tools - (Brainstorm\Future Idea)
 A collection of tools\machines\objects that can be used for location/container based mission/quests.
 * Containers
-** Capsule
-** Crate
-** (Hidden) Trigger Location
+    * Capsule
+    * Crate
+    * (Hidden) Trigger Location
 * Player Placeables
-** Flag
-** Generic Device
-
+    * Flag
+    * Generic Devices
+        * ARTHER Scanner Dock
 
 
 ### Dimensial Transiver - (Machine)
