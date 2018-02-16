@@ -2,12 +2,16 @@
 ## Summary 
 Mission Command is a Goal\Mission\Quest\Collabration Framework is a mod for other modders or players to create or interact with quests within FortressCraft Evolved.
 
-Note: If you are looking for Missions\Quests try the "Mission Complete" modpack, with 
+Note: If you are looking for Missions\Quests try the "Mission Complete" mod quest pack, which contains:
+**Stranded Series - A FCE Storyline**
 * Episode 1 - Stranded (Storyline Quest Series)
 * Episode 2 - Under an Alien Sky (Storyline Quest Series)
 * Episode 3 - We're Not Alone (Storyline Quest Series)
+
+**Gameplay Series**
 * Standalone - Journey to the Center - A Mission Command Quest Line For Automation
 * Standalone - Challenge Collection #1 - A group challenges for any player to explore
+* Standalone - Challenge Collection #2 - A collection of FCE Community Suggested Quests
 
 Note: This mod does not add any quests by itself, it only adds the framework for other mods to add quests 
 Note: Requires mod "Mission Tablet"
@@ -46,21 +50,32 @@ Gating mechanic for missions\quests\triggers. Allows players to upgrade their Mi
 
 -Must be linked to a Tablet.
 
-### Mission Pod
-A container that can be used for location/container based mission/quests.
 
-
-## Dimensial Transiver - (Machine)
-
-Allows a player to turn in the items required or pick up a reward, when applicable. Must be linked with a Tablet.
-
-Required Research: TODO Pending (e.g. Mission Access - IO)
 
 ## Future Ideas
 ### Mission Teleport (Machine)
 Transports the player to a quest location.
 ### Mission Command Admin Application - (ModExtension: Mission Tablet Application) - Future Idea
 An interface for creating or managing quests. TODO - Persistence may not be possible and need to be exported to be handled outside of the game.
+
+### Mission Tools - (Brainstorm\Future Idea)
+A collection of tools\machines\objects that can be used for location/container based mission/quests.
+* Containers
+** Capsule
+** Crate
+** (Hidden) Trigger Location
+* Player Placeables
+** Flag
+** Generic Device
+
+
+
+### Dimensial Transiver - (Machine)
+
+Allows a player to turn in the items required or pick up a reward, when applicable. Must be linked to a Tablet.
+
+Required Research: TODO Pending (e.g. Mission Access - IO)
+
 
 ## Quest\Mission\Goal(Concept)
 
