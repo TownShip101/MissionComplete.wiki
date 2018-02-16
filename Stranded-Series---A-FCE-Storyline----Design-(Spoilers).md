@@ -19,28 +19,39 @@ Persistence
 ## Episode 1 - Stranded 
 ### Synopsis: 
 Episode 1 Gated Goal: Construct your first Small Communication Array
-Scope: Covers basically t1/t2
-* Immediate Situation - Reflection [GATE1]
-    * Orbital Station
-    * Impact and Crash
-    * Planet
-* Technology Introduction - Phase 1 [GATE1]
-    * CPH
-    * Tablet (Mission System)
-* Immediate Situation - Taking Stock [GATE2]
-    * Crashsite\Repair?
-    * Soil
-    * Flora\Fauna
-    * unable to contact anyone in orbit
-    * 
-* Personal Backstory (Dynamic/Multiple Options) [GATE2]
-    * Why were you in space at this time and location (Class Selection)
-    * What/If anything you left behind
-* Technology Introduction - Phase 2[GATE3]
-    * Comm Array (Mission System)
-    * Fabricators
-    * Too much for humans alone, Automation
-* Immediate Situation - Taking Stock [GATE2]
+Scope: Covers basically T1/T2
+
+| GATE | ID | Group | Mission | Details |
+| --- | --- | --- | --- | --- |
+| 1 |  | Immediate Situation - Reflection |   |   |
+|  |   |   |   Orbital Station  |   |
+|  |   |   |   Impact and Crash  |   |
+|  |   |   |   Planet |   |
+|  |   |   |   |   |   |
+| 1 |   | Technology Introduction - Phase 1  |   |   |   |
+|  |   |   |   CPH |   |
+|  |   |   |   Ship |   |
+|  |   |   |   Tablet (Mission System) |   |
+|  |   |   |   |  |   |
+| 2 |   | Immediate Situation - Taking Stock |   |  |   |
+|  |   |   |  Crashsite\Repair?  |   |
+|  |   |   |  Soil  |   |
+|  |   |   |  Flora\Fauna  |   |
+|  |   |   |  unable to contact anyone in orbit  |   |
+| 2 |   |  Personal Backstory (Dynamic/Multiple Options) |    |   |
+|  |   |   |  Why were you in space at this time and location (Class Selection)  |   |
+|  |   |   |  What/If anything you left behind  |   |
+| 3 |   |  Technology Introduction - Phase 2 |    |   |
+|  |   |   |  Comm Array (Mission System)  |   |
+|  |   |   |   Fabricators |   |
+|  |   |   |  Too much for humans alone, Automation  |   |
+|  |   | Immediate Situation - A Plan  |    |   |
+|  |   |   |    |   |
+|  |   |   |    |   |
+|  |   |   |    |   |
+|  |   |   |    |   |
+|  |   |   |    |   |
+|  |   |   |    |   |
 
 ## Episode 2 - Under an Alien Sky
 Episode 2 Gated Goal: 
