@@ -5,8 +5,8 @@ Here are some critical worldbuilding elements which will be used to guide the st
 | --- | --- | --- | --- | --- |
 |   | Who  |   |   |   |
 | 1.1.1  |   | Are the players human?  |   |  One of the skins is a green humanoid |
-| 1.1.2  |   | Who are the known races in the universe?  |   |   |
-| 1.1.3  |   | Who are the known factions in the universe? |   |   |
+| 1.1.2  |   | Who are the known races in the universe?  |   | or roughly how many  |
+| 1.1.3  |   | Who are the known factions in the universe? |   | or roughly how many |
 | 1.1.4  |   | Who is the Hivemind?|   |  Think native to this planet, vs Zerg |
 | 1.1.5  |   | Is anyone behind the hivemind efforts?  |   | 3rd party using them as bioweapons |
 | 1.1.6  |   | Who is the player\role to be capable of surviving on a planet?  |   |   |
@@ -27,13 +27,18 @@ Here are some critical worldbuilding elements which will be used to guide the st
 | 2.1.6  |   |  Do we have FTL ships? |   |  Generational\Cryo vs Neartime |
 | 2.1.7  |   |  Do we have FTL communications? |   |   |
 | 2.1.8  |   |  Do we have FTL At all? |   | e.g. no direct tech, instead wormholes, alien gates  |
+| 2.1.9  |   |  Automation of FCE scale is a force multiplier, what was the driving force behind the development of automation like this |   | e.g. Humans almost extinct, automation was necessary for survival? Greed? Trust\Elite   |
+|   |   |   |   |   |
 |   |   |   |   |   |
 | 2.2.1  |   |  What ties does humanity have with Earth\Sol, if at all? |   |   |
-| 2.2.2  |   |  What is the government structure of the players' faction |   | e.g. Star Trek, Star Wars, Military,    |
+| 2.2.2  |   |  What is the government structure of the players' faction |   | e.g. Star Trek, Star Wars, Military, Corporate   |
+| 2.2.3 |    |  Is there any rule of law |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
 |   |   |   |   |   |
 |   | When  |   |   |   |
 |   |   | Current Year  |   |   |
-|   |   |   |   |   |
+|   |   | When were major milestones?  |   |  Milestones based on how far along humans and place in galaxy|
 |   |   |   |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
@@ -45,7 +50,7 @@ Here are some critical worldbuilding elements which will be used to guide the st
 |   |   |  Planet:  |   | Kismet? (Destiney/Fate)  |
 |   |   |  Orbit: Day: Year:  |   |   |
 |   |   |   |   |   |
-|   |   |    |   |   |
+|   |   |  Where in relation to we are from civilization? |   |   |
 |   |   |   |   |   |
 |   |   |    |   |   |
 |   |   |   |   |   |
