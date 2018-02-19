@@ -13,7 +13,7 @@ Here are some critical worldbuilding elements which will be used to guide the st
 | 1.1.7  |   | Who is the organization the players belong to?  |   |   |
 |   |   |   |   |   |
 | 1.2.1  |   | Who is the orbital station(Name)?  |   |   |
-|   |   |   |   |   |
+| 1.2.2  |   | Are there any known persons of interest in FCE Lore? |   |  Leaders, Inventor, Corp., etc. |
 |   |   |   |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
@@ -37,20 +37,25 @@ Here are some critical worldbuilding elements which will be used to guide the st
 |   |   |   |   |   |
 |   |   |   |   |   |
 |   | When  |   |   |   |
-|   |   | Current Year  |   |   |
-|   |   | When were major milestones?  |   |  Milestones based on how far along humans and place in galaxy|
+| 3.1.1  |   | Current Year  |   |   |
+| 3.1.2  |   | When were major milestones?  |   |  Milestones based on how far along humans and place in galaxy|
 |   |   |   |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
-|   |   | Is this the first time facing hiveminds?  |   |   |
+| 3.2.1  |   | Is this the first time facing hiveminds?  |   |   |
 |   | Where   |   |   |   |
-|   |   |  Galaxy:  |   |   |
-|   |   | Sector:  |   |  Orion Arm? |
-|   |   | (Solar?) System:   |   |   |
-|   |   |  Planet:  |   | Kismet? (Destiney/Fate)  |
-|   |   |  Orbit: Day: Year:  |   |   |
+| 4.1.1  |   |  Galaxy:  |   |   |
+| 4.1.2  |   | Sector:  |   |  Orion Arm? |
+| 4.1.3  |   | (Solar?) System:   |   |   |
+| 4.1.4  |   |  Planet:  |   | Kismet? (Destiney/Fate)  |
+| 4.1.5  |   |  Orbit: Day: Year:  |   |   |
 |   |   |   |   |   |
-|   |   |  Where in relation to we are from civilization? |   |   |
+| 4.2.1  |   |  Where in relation to we are from civilization? |   |   |
 |   |   |   |   |   |
-|   |   |    |   |   |
+|   | Why  |    |   |   |
+| 5.1.1  |   | Why is there an OET in orbit?  |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
 |   |   |   |   |   |
