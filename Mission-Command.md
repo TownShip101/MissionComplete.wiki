@@ -54,6 +54,10 @@ Gating mechanic for missions\quests\triggers. Allows players to upgrade their Mi
 
 
 ## Future Ideas
+### Mission Analyzer (Machine)
+Allows for quests that need to scan items, such as mob drops to learn about mobs
+### Mission Command Center ( Room? )
+
 ### Mission Teleport (Machine)
 Transports the player to a quest location.
 ### Mission Command Admin Application - (ModExtension: Mission Tablet Application) - Future Idea
