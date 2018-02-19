@@ -57,7 +57,7 @@ Scope: Covers basically T1/T2
 
 | ID | Mission | Details |
 | --- | --- | --- |
-|  | Gate 3 to ? | Comm Array (Mission System) |
+|  | Gate 3 to? | Comm Array (Mission System) |
 |  | Fabricators  |  |
 |  | Automation  | Too much for humans alone |
 |  | Flora\Fauna |  |
@@ -70,20 +70,24 @@ Scope: Covers basically T1/T2
 
 ## Episode 2 - Under an Alien Sky
 Episode 2 Gated Goal: 
+
 Scope: Reach T3/T4 and defend your base
 
 ## Episode 3 - We're Not Alone
 Episode 3 Gated Goal: Make Contact? FTL? Dimensional? 
+
 Scope: Take out the Hiveminds and make contact 
 
 # Season 2 - DLC 1 - FF 
 ## Episode 4 - Unshakable Cold?
 Episode 4 Gated Goal: Build Star Portal, takes huge power
+
 Scope: Take out the CC/C5
 
 # Season 3 - DLC 2 - Adventure
 ## Episode 4 - 
 Episode 4 Gated Goal:
+
 Scope: 
 
 
