@@ -88,26 +88,7 @@ Scope:
 
 
 # Content Details
-## Who
-* Are we players human?
-## What
-* What are we humans doing here before the crash
-* Do we have FTL ships/communication?
-## When 
-Year:
-## Where - Location
-Galaxy: Orion Arm?
-Sector: 
-(Solar?) System:
-Planet: Kismet? (Destiney/Fate)
-Orbit: Day: Year:
-## Human Impacts
-Orbital Station
-* Name: 
-* Role
 
-
-## Alien Impacts
 
 
 
