@@ -10,6 +10,7 @@ Here are some critical worldbuilding elements which will be used to guide the st
 | 1.1.4  |   | Who is the Hivemind?|   |  Think native to this planet, vs Zerg |
 | 1.1.5  |   | Is anyone behind the hivemind efforts?  |   | 3rd party using them as bioweapons |
 | 1.1.6  |   | Who is the player\role to be capable of surviving on a planet?  |   |   |
+| 1.1.7  |   | Who is the organization the players belong to?  |   |   |
 |   |   |   |   |   |
 | 1.2.1  |   | Who is the orbital station(Name)?  |   |   |
 |   |   |   |   |   |
