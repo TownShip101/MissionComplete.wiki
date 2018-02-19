@@ -15,7 +15,7 @@ Here are some critical worldbuilding elements which will be used to guide the st
 | 1.2.1  |   | Who is the orbital station(Name)?  |   |   |
 | 1.2.2  |   | Are there any known persons of interest in FCE Lore? |   |  Leaders, Inventor, Corp., etc. |
 |   |   |   |   |   |
-|   |   |   |   |   |
+| 1.3.1  |   | Mob Types\Names  |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
 |   | What  |   |   |   |
