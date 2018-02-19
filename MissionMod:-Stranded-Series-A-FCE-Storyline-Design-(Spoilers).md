@@ -85,8 +85,8 @@ Episode 4 Gated Goal: Build Star Portal, takes huge power
 Scope: Take out the CC/C5
 
 # Season 3 - DLC 2 - Adventure
-## Episode 4 - 
-Episode 4 Gated Goal:
+## Episode 5 - 
+Episode 5 Gated Goal:
 
 Scope: 
 
